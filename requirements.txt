@@ -3,4 +3,5 @@ uvicorn[standard]
 python-multipart
 pypdf
 chromadb
-httpx
+openai
+python-dotenv
